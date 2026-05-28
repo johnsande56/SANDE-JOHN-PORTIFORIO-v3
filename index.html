@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sande John | Premium Developer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --bg:#070B11;
+  --card:#111826;
+  --card2:#151D2D;
+  --text:#F5F7FA;
+  --muted:#9BA6B2;
+  --accent:#00D4FF;
+  --accent2:#7C4DFF;
+  --border:rgba(255,255,255,0.08);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',sans-serif;
+  overflow-x:hidden;
+}
+
+/* BACKGROUND GLOW */
+
+body::before{
+  content:"";
+  position:fixed;
+  width:500px;
+  height:500px;
+  background:rgba(0,212,255,0.12);
+  filter:blur(120px);
+  top:-200px;
+  left:-100px;
+  z-index:-1;
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  width:500px;
+  height:500px;
+  background:rgba(124,77,255,0.12);
+  filter:blur(120px);
+  bottom:-200px;
+  right:-100px;
+  z-index:-1;
+}
+
+h1,h2,h3{
+  font-family:'Space Grotesk',sans-serif;
+}
+
+.container{
+  width:min(1150px,90%);
+  margin:auto;
+}
+
+/* HEADER */
+
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  backdrop-filter:blur(18px);
+  background:rgba(7,11,17,0.6);
+  border-bottom:1px solid var(--border);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 0;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:700;
+  background:linear-gradient(90deg,var(--accent),#fff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  gap:35px;
+}
+
+.nav-links a{
+  color:var(--text);
+  text-decoration:none;
+  transition:.3s;
+  font-weight:500;
+  position:relative;
+}
+
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  width:0;
+  height:2px;
+  background:var(--accent);
+  left:0;
+  bottom:-5px;
+  transition:.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+.nav-links a:hover{
+  color:var(--accent);
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  position:relative;
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:60px;
+  align-items:center;
+}
+
+.hero h1{
+  font-size:72px;
+  line-height:1.05;
+  margin-bottom:25px;
+}
+
+.gradient{
+  background:linear-gradient(90deg,var(--accent),#ffffff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  color:var(--muted);
+  font-size:19px;
+  max-width:650px;
+  margin-bottom:40px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:16px 32px;
+  border-radius:14px;
+  text-decoration:none;
+  font-weight:600;
+  transition:.35s;
+}
+
+.btn-primary{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:white;
+  box-shadow:0 10px 30px rgba(0,212,255,0.25);
+}
+
+.btn-primary:hover{
+  transform:translateY(-4px) scale(1.02);
+}
+
+.btn-secondary{
+  border:1px solid var(--border);
+  color:var(--text);
+  background:rgba(255,255,255,0.03);
+}
+
+.btn-secondary:hover{
+  border-color:var(--accent);
+  background:rgba(0,212,255,0.08);
+}
+
+/* HERO CARD */
+
+.hero-card{
+  background:linear-gradient(
+    180deg,
+    rgba(255,255,255,0.06),
+    rgba(255,255,255,0.02)
+  );
+  border:1px solid var(--border);
+  border-radius:28px;
+  padding:35px;
+  backdrop-filter:blur(16px);
+  position:relative;
+  overflow:hidden;
+}
+
+.hero-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    135deg,
+    rgba(0,212,255,0.12),
+    transparent,
+    rgba(124,77,255,0.12)
+  );
+}
+
+.code{
+  position:relative;
+  z-index:2;
+  font-family:monospace;
+  color:#D6E2F0;
+  line-height:2;
+}
+
+.tag{
+  display:inline-block;
+  padding:10px 18px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  margin:8px;
+  color:var(--muted);
+}
+
+/* SECTION */
+
+section{
+  padding:120px 0;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:18px;
+  font-size:48px;
+}
+
+.section-sub{
+  text-align:center;
+  color:var(--muted);
+  max-width:700px;
+  margin:auto auto 70px;
+}
+
+/* CARDS */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:28px;
+}
+
+.card{
+  background:linear-gradient(
+    180deg,
+    rgba(255,255,255,0.04),
+    rgba(255,255,255,0.02)
+  );
+  border:1px solid var(--border);
+  padding:35px;
+  border-radius:24px;
+  transition:.35s;
+  position:relative;
+  overflow:hidden;
+}
+
+.card::before{
+  content:"";
+  position:absolute;
+  width:200px;
+  height:200px;
+  background:rgba(0,212,255,0.06);
+  border-radius:50%;
+  top:-100px;
+  right:-100px;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  border-color:rgba(0,212,255,0.4);
+}
+
+.card h3{
+  margin-bottom:15px;
+  font-size:24px;
+}
+
+.card p{
+  color:var(--muted);
+}
+
+/* STATS */
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:25px;
+}
+
+.stat{
+  text-align:center;
+  padding:40px;
+  border-radius:22px;
+  background:var(--card);
+  border:1px solid var(--border);
+}
+
+.stat h2{
+  font-size:52px;
+  margin-bottom:10px;
+  background:linear-gradient(90deg,var(--accent),#fff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* CONTACT */
+
+.contact-box{
+  background:linear-gradient(
+    180deg,
+    rgba(255,255,255,0.04),
+    rgba(255,255,255,0.02)
+  );
+  border:1px solid rgba(0,212,255,0.15);
+  padding:60px;
+  border-radius:32px;
+  text-align:center;
+}
+
+.contact-grid{
+  margin-top:50px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.contact-item{
+  background:rgba(255,255,255,0.03);
+  padding:25px;
+  border-radius:20px;
+  border:1px solid var(--border);
+}
+
+.contact-item h4{
+  color:var(--accent);
+  margin-bottom:12px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  font-size:13px;
+}
+
+.contact-item a{
+  text-decoration:none;
+  color:var(--text);
+}
+
+.contact-item a:hover{
+  color:var(--accent);
+}
+
+/* FOOTER */
+
+footer{
+  padding:50px 0;
+  text-align:center;
+  color:var(--muted);
+  border-top:1px solid var(--border);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  .hero-grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero{
+    padding:120px 0 60px;
+  }
+
+  .hero h1{
+    font-size:48px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .nav-links{
+    display:none;
+  }
+
+  .hero h1{
+    font-size:38px;
+  }
+
+  .section-title{
+    font-size:36px;
+  }
+
+  section{
+    padding:90px 0;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Sande John</div>
+
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#stats">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+
+  <div class="container">
+
+    <div class="hero-grid">
+
+      <div>
+
+            <h1>
+              Building 
+              <span class="gradient">
+                Modern Digital Systems
+              </span>
+              For Businesses
+            </h1>
+
+            <p>
+              Web developer and automation specialist focused on
+              high-performance websites, internal business tools,
+              and scalable automation systems for modern companies.
+            </p>
+
+              <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">
+                  Hire Me
+                </a>
+
+                <a href="secindex.html" class="btn btn-secondary">
+                  View More work
+                </a>
+              </div>
+
+      </div>
+
+        <div class="hero-card">
+
+          <div class="code">
+
+            &gt; Frontend Stack <br>
+            React / Next.js / Tailwind <br><br>
+
+            &gt; Backend Systems <br>
+            Node.js / APIs / PostgreSQL <br><br>
+
+            &gt; Automation <br>
+            WhatsApp Bots / CRM / Workflows <br><br>
+
+            &gt; Deployment <br>
+            Vercel / Railway / GitHub
+
+         </div>
+
+        </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="services">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Premium Services
+    </h2>
+
+    <p class="section-sub">
+      Helping startups and businesses build scalable,
+      modern and automated digital solutions.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Web Applications</h3>
+        <p>
+          Fast, scalable and responsive modern websites
+          and SaaS applications using cutting-edge technologies.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Automation Systems</h3>
+        <p>
+          Automate orders, customer communication,
+          invoicing and repetitive business operations.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>UI/UX Optimization</h3>
+        <p>
+          Clean interfaces with premium user experience
+          focused on performance and conversions.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="skills">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Tech Stack
+    </h2>
+
+    <p class="section-sub">
+      Production-ready technologies for scalable systems.
+    </p>
+
+    <div style="text-align:center;">
+
+      <span class="tag">React</span>
+      <span class="tag">Next.js</span>
+      <span class="tag">TypeScript</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">Tailwind CSS</span>
+      <span class="tag">PostgreSQL</span>
+      <span class="tag">MongoDB</span>
+      <span class="tag">Supabase</span>
+      <span class="tag">GitHub</span>
+      <span class="tag">Vercel</span>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="stats">
+
+  <div class="container">
+
+    <div class="stats">
+
+      <div class="stat">
+        <h2>10+</h2>
+        <p>Projects Built</p>
+      </div>
+
+      <div class="stat">
+        <h2>100%</h2>
+        <p>Responsive Design</p>
+      </div>
+
+      <div class="stat">
+        <h2>24/7</h2>
+        <p>Learning & Building</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="contact">
+
+  <div class="container">
+
+    <div class="contact-box">
+
+      <h2 class="section-title">
+        Let’s Build Something Great
+      </h2>
+
+      <p class="section-sub">
+        Open for freelance work, collaborations,
+        internships and startup opportunities.
+      </p>
+
+      <div class="contact-grid">
+
+        <div class="contact-item">
+          <h4>Email</h4>
+          <a href="mailto:johnsande56@gmail.com">
+            johnsande56@gmail.com
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <h4>WhatsApp Algeria</h4>
+          <a href="tel:+213554157267">
+            +213 554 157 267
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <h4>WhatsApp Uganda</h4>
+          <a href="https://wa.me/256704693148">
+            +256 704 693 148
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 Sande John — Designed for impact.
+  </div>
+</footer>
+
+</body>
+</html>

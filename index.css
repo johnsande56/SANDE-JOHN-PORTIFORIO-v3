@@ -1,0 +1,230 @@
+ 
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{  background: linear-gradient(to top, rgba(0,0,0,0.5)50%, rgba(0,0,0,0.5)50%), url(2.jpg);   
+        background-position: center;
+        background-size: cover;
+        height: 150vh;  
+}
+
+   
+ .menu{
+   
+   flex: 1;
+   max-width: 500px;
+ }
+.navbar{
+   padding-right: 5px;
+   padding-left: 5px;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    top:0px;
+    background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .4), rgba(0, 0, 0, .2));
+ }
+
+ .logo{
+    font-size: 25px;
+    color: #ff7200;
+    font-family: arial;
+ }
+
+ ul {
+   padding-left: 0;
+   padding-right: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-decoration: none;
+    list-style: none;
+    margin: 0 10px;
+ } 
+  ul li{
+   margin-left: 20px;
+  }
+
+ ul li a{
+      color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    
+    text-decoration: none;
+    transition: .4s ease;
+ }
+
+ ul li a:hover{
+    color: #ff7200;
+ }
+.search{
+   display: flex;
+}
+
+  .srch{
+
+    font-family: times New Roman;
+    background: transparent;
+    border: 1px solid #ff7200;
+    color: #fff;
+   height: 40px;
+   border-radius: 20px;
+   
+  } 
+  .btn{
+    color: #fff;
+    background-color: #ff7200;
+    padding: 2px 4px;
+    border-radius: 5px;
+    border: none;
+  }
+  .btn:hover{
+    color: #ff7200;
+    background-color: #ffe;
+    transition: .4s ease;
+  }
+  .content{
+   padding-top: 200px;
+   padding-left: 70px;
+
+  }
+  h1{
+   font-family: sans-serif;
+   font-weight: bold;
+   font-size: 70px;
+   color: #fff;
+   text-align: center;
+
+  }
+  h1 span{
+   color: #ff7200;
+  }
+  .par{
+   font: italic;
+   color: #ffe;
+   font-size: 20px;
+  }
+  .tt{
+   margin-top: 60px;
+   text-align: center;
+  }
+  .cn{
+   color: white;
+   font-family: Arial;
+   font-weight: bold;
+   text-decoration: none;
+   border: 2px solid #ff7200;
+   padding: 10px 30px;
+   background-color: #ff7200;
+   border-radius: 10px;
+   transition: .3s ease-in-out;
+   /* animation-duration: 3s;
+   animation-timing-function: ease;
+   animation-delay: 0ms;
+   animation-direction: alternate;
+   animation-iteration-count: infinite;
+   animation-name: calc(top, red,green);
+   animation: name duration timing-function delay iteration-count direction fill-mode; */
+  }
+  .form{
+   margin-top: 100px;
+   background-color: black;
+   width: 600px;
+   height:500px;
+   border-radius: 20px;
+   
+  }
+  h2{
+   color: #ffe;
+   font-family: italic;
+   font-weight: bold;
+   text-align: center;
+   padding-top: 5px;
+   margin-bottom: 50px;
+  }
+  input{
+   width: 300px;
+   height: 30px;
+   margin-top: 20px;
+   display: block;
+   margin-left: 110px;
+   color: white;
+   background: transparent;
+   padding: 4px 8px;
+   border-radius: 10px;
+   border: 2px solid #ff7200;
+
+  }
+  .cn:hover{
+   color: #ff7200;
+   background-color: #ffe;
+  }
+  .btnn{
+   margin-left: 200px;
+    margin-top: 10px;
+   text-decoration: none;
+   border: 2px solid #ff7200;
+   padding: 5px 15px;
+   background-color: #ff7200;
+   border-radius: 10px;
+   transition: .3s ease;
+  }
+  .btnn a:hover{
+color: #ff7200;
+
+  }
+  .btnn:hover{
+   background-color: #ffe;
+   border-color: white;
+  }
+  .btnn a{
+transition: .3s ease;
+   text-decoration: none;
+   color: white;
+   font-family: Arial;
+   font-weight: bold;
+  }
+ .link{
+   margin-top: 50px;
+   text-align: center;
+   padding-top: 20px;
+   color: #ffe;
+ }
+ p a{
+
+   color: #ff7200;
+   font-family: Arial;
+   font-weight: bold;
+   margin-left: 60px;
+ }
+  p a:hover{
+color: #ffe;
+  }
+ .icon{
+   margin-top: 30px;
+   text-align: center;
+ }
+ .icon a{
+   color: #ff7200;
+   font-size: 20px;
+   padding: 10px;
+ }
+  .icon a:hover{
+   color: #ffe;
+  }
+ .ty{
+   text-align: center;
+   margin-top: 50px;
+   color: black;
+ }
+@media(max-width:900px){
+
+ 
+ 
+}
